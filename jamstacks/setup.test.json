@@ -1,0 +1,28 @@
+{
+  "domain": "copperplate-press.example",
+  "values": {
+    "name": "Copper & Quill Printworks",
+    "timeZone": "Europe/London",
+    "description": "Custom shop signs, cut vinyl decals, and short-run café print — checked by hand and proofed first.",
+    "headline": "Sharp signs & bold decals. Proofed by hand, printed to last.",
+    "introduction": "Send over a rough layout or print-ready artwork. We inspect every detail, share a digital proof, and press once approved.",
+    "email": "studio@copperplate-press.example",
+    "phone": "+44 117 496 0482",
+    "address": {
+      "streetAddress": "18 Stokes Croft",
+      "addressLocality": "Bristol",
+      "addressRegion": "",
+      "postalCode": "BS1 3PR",
+      "addressCountry": "GB"
+    },
+    "hours": {
+      "monday": "09:00–17:00",
+      "tuesday": "09:00–17:00",
+      "wednesday": "09:00–17:00",
+      "thursday": "09:00–18:00",
+      "friday": "09:00–16:30",
+      "saturday": "",
+      "sunday": ""
+    }
+  }
+}

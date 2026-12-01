@@ -81,3 +81,23 @@ and Pages never import/read it. Keep site.config.json, the form and workflow out
 light/dark captures after a fresh normal build and run node --test jamstacks/config.test.mjs separately.
 Each new template needs its own business-led layout/fonts/art and OG image; do not ship the neutral
 starter as a final design. Remove `plan/` and `.claude/skills/` before publishing a gallery template once reviewed.
+
+## File ownership (Marigold Proof Printworks)
+
+- `site.config.json`: business `name`, `description`, `domain`, `timeZone` (`America/Chicago`) and `jamstacks` config.
+- `content/business.ts`: bindable setup literals (`headline`, `publicEmail`, `publicPhone`, `mapAddress`, `openingSchedule`) and `business` (`email`, `phone`, `address`, `mapQuery`, `hours`, `hoursNotes`, `turnaround`, `faq`, `enquiries`).
+- `content/products.ts`: product catalog (`fromPrice` in USD cents or `null`, `available`, `featured`, `turnaroundDays`, `finishes`).
+- `content/finishes.ts`, `content/artwork.ts`, `content/formats.ts`: finishes, preflight requirements and accepted formats.
+- `app/page.tsx`, `app/work/page.tsx`, `app/artwork/page.tsx`, `app/shop/page.tsx`, `app/contact/page.tsx`, `app/not-found.tsx`: verbatim page copy and route composition.
+- `components/art.tsx`, `components/overprint-heading.tsx`, `components/hero.tsx`, `components/page-head.tsx`, `components/hours-ticket.tsx`, `components/work-tabs.tsx`: visual system and artwork (no business-specific text in SVG art).
+
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->

@@ -1,0 +1,22 @@
+{
+  "templateId": "next-printshop-bold",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "fullPage": false,
+  "captures": [
+    {
+      "mode": "light",
+      "sha256": "cfb4a4079e917b4288a838d12882d584162e24f7e23e6db5ff7a674690512bea",
+      "file": "jamstacks/home-light.jpg",
+      "bytes": 208017
+    },
+    {
+      "mode": "dark",
+      "sha256": "577ebefce7bd2804726af211888831a07444ce12055e35c8ddf4d02e63a10088",
+      "file": "jamstacks/home-dark.jpg",
+      "bytes": 206501
+    }
+  ]
+}
